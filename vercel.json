@@ -1,7 +1,7 @@
 {
   "version": 2,
   "rewrites": [
-    { "source": "/(.*)", "destination": "<FRAMER_URL>/$1" }
+    { "source": "/(.*)", "destination": "https://focused-world-831410.framer.app/$1" }
   ],
   "headers": [
     {
