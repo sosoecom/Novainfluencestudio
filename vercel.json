@@ -1,10 +1,7 @@
 {
   "version": 2,
   "rewrites": [
-    { "source": "/mentions-legales", "destination": "/mentions-légales.html" },
-    { "source": "/politique-de-confidentialite-rgpd", "destination": "/politique-de-confidentialité-rgpd.html" },
-    { "source": "/cgv", "destination": "/conditions-générales-de-vente.html" },
-    { "source": "/cgu", "destination": "/conditions-générales-d’utilisation.html" }
+    { "source": "/(.*)", "destination": "<FRAMER_URL>/$1" }
   ],
   "headers": [
     {
